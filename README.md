@@ -1,8 +1,16 @@
 # webTRX-connect-software
 
-WebTRX Android版の配布専用リポジトリです。TT01と一般Androidで共通のUniversal APK（ARM32／ARM64）を配布します。開発ソース、試作APK、署名鍵、認証情報はここに置きません。
+WebTRX Android版の配布専用リポジトリです。TT01と一般Androidで共通のUniversal APK（ARM32／ARM64）を配布します。開発ソース、内部用のデバッグAPK、署名鍵、認証情報はここに置きません。
 
 **配布準備中です。** 正式なAPKはまだ公開していません。
+
+## 実行検証用の配布
+
+検証版を公開する場合は [Releases](https://github.com/T-labDevelopment/webTRX-connect-software/releases) に **Pre-release** として掲載します。配布するのは署名済みの非デバッグAPKです。Androidのブラウザーで各リリースのAPKを開き、端末の確認画面でインストールします。Google Playは使用しません。
+
+検証版は通常の最新版と分け、アプリ内更新の配信対象にはしません。既存のアプリと署名が違う場合は上書きできません。設定・登録情報を保持する必要がある場合は、既存アプリを削除せず配布元に確認してください。
+
+問題が確認された場合は、該当する検証版のReleaseを取り下げ、新規ダウンロードを停止します。既に取得したAPKやインストール済みアプリは自動では消えません。該当版をご利用の方は、使用を中止してください。
 
 ## オンライン更新
 
